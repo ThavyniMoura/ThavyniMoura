@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá, eu sou o Thavyni Ferreira Alves de Moura! 👋
 
-<!--
-**ThavyniMoura/ThavyniMoura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+🎓 Tecnólogo em Cibersegurança pela UNOPAR.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tenho conhecimentos em Segurança da Informação, Redes de Computadores, Python, Linux, Computação em Nuvem, Criptografia, Nmap, Cisco Packet Tracer e Programação para Redes.
+
+🎯 Atualmente busco minha primeira oportunidade como Analista de Segurança da Informação Júnior, SOC N1, Analista de Redes ou áreas relacionadas, preferencialmente em Home Office.
+
+---
+
+## Tecnologias
+
+- Segurança da Informação
+- Redes de Computadores
+- Python
+- Linux
+- TCP/IP
+- Cisco Packet Tracer
+- Nmap
+- Criptografia
+- Computação em Nuvem
+- Git e GitHub
+
+---
+
+## Projetos
+
+Em breve estarão disponíveis neste perfil os projetos desenvolvidos durante minha graduação e estudos práticos em Cibersegurança.
+
+---
+
+## Contato
+
+📍 Içara - SC - Brasil
+
+💼 LinkedIn:
+https://www.linkedin.com/in/thavynimoura
+
+📧 E-mail:
+thavyniiferreira@gmail.com
