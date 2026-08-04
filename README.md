@@ -27,8 +27,10 @@
 
 ## Projetos
 
-Em breve estarão disponíveis neste perfil os projetos desenvolvidos durante minha graduação e estudos práticos em Cibersegurança.
-
+* *[Inventário de Ativos de TI](https://github.com/ThavyniMoura/inventario_ativos): ** Aplicação Desktop em Python (CustomTkinter+SQLite) para gerenciamento completo de ativos de TI e vinculação de responsáveis.
+  
+* *(Em breve)* Novos projetos de Infraestrutura e Cibersegurança
+  
 ---
 
 ## Contato
